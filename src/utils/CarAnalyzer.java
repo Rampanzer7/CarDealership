@@ -98,7 +98,7 @@ public class CarAnalyzer {
                 .mapToInt(Car::getMileage)
                 .average()
                 .orElse(0);
-        System.out.printf("%nСредний пробег всех машин: %.1f км%n", avgMileage);
+        System.out.printf("%n Средний пробег всех машин: %.1f км%n", avgMileage);
 
         System.out.println("\nТоп 3 по цене:");
         allCars.stream()
