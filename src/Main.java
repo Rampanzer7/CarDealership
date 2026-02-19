@@ -119,7 +119,7 @@ public class Main {
     }
 
     private static void showCarsByYear() {
-        System.out.println("\nМАШИНЫ ПО ГОДУ (от новых к старым):");
+        System.out.println("\nМАШИНЫ ПО ГОДУ:");
         List<Car> sortedCars = dealership.getCarsSortedByYear();
         if (sortedCars.isEmpty()) {
             System.out.println("  Нет машин");
