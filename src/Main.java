@@ -113,7 +113,7 @@ public class Main {
                 .mapToInt(Car::getMileage)
                 .average()
                 .orElse(0);
-        System.out.printf("%nСредний пробег: %.1f км%n", avgMileage);
+        System.out.printf("%n Средний пробег: %.1f км%n", avgMileage);
 
         menu.waitForEnter();
     }
